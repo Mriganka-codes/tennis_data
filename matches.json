@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-29T05:59:56.216364",
-  "count": 56,
+  "last_updated": "2026-11-29T15:26:10.131478",
+  "count": 77,
   "matches": [
     {
       "tournament": "San Salvador challenger",
@@ -31,155 +31,137 @@
     },
     {
       "tournament": "Hersonissos 6 challenger",
-      "time": "09:00",
+      "time": "09:05",
       "player1": "Ovcharenko O.",
       "player2": "Henning P. (2)",
-      "odds1": 3.62,
+      "odds1": 3.64,
       "odds2": 1.26,
       "tour": "ATP"
     },
     {
       "tournament": "Hersonissos 7 challenger",
-      "time": "09:00",
-      "player1": "Chatziavraam N.",
-      "player2": "Kountourakis I. (10)",
-      "odds1": 7.78,
-      "odds2": 1.06,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Hersonissos 7 challenger",
-      "time": "09:00",
+      "time": "09:05",
       "player1": "Cizek J. (6)",
       "player2": "Kalaitzis V.",
       "odds1": 1.01,
-      "odds2": 15.14,
+      "odds2": 14.88,
       "tour": "ATP"
     },
     {
       "tournament": "Hersonissos 7 challenger",
-      "time": "09:00",
-      "player1": "Jones A.",
-      "player2": "Markov V. (9)",
-      "odds1": null,
-      "odds2": null,
+      "time": "09:05",
+      "player1": "Markov V. (9)",
+      "player2": "Jones A.",
+      "odds1": 1.61,
+      "odds2": 2.19,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Hersonissos 7 challenger",
+      "time": "09:05",
+      "player1": "Kountourakis I. (10)",
+      "player2": "Chatziavraam N.",
+      "odds1": 1.06,
+      "odds2": 7.9,
       "tour": "ATP"
     },
     {
       "tournament": "Chisinau 2 challenger",
       "time": "09:30",
+      "player1": "Charlton J. (11)",
+      "player2": "Gorban A.",
+      "odds1": 1.6,
+      "odds2": 6.79,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Chisinau 2 challenger",
+      "time": "09:40",
       "player1": "Guttau N. (4)",
       "player2": "Crisostomo G.",
-      "odds1": 1.3,
-      "odds2": 3.3,
+      "odds1": 1.32,
+      "odds2": 3.17,
       "tour": "ATP"
     },
     {
       "tournament": "Chisinau 2 challenger",
-      "time": "09:30",
-      "player1": "Gorban A.",
-      "player2": "Charlton J. (11)",
-      "odds1": null,
-      "odds2": null,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Chisinau 2 challenger",
-      "time": "09:30",
+      "time": "09:40",
       "player1": "Rottoli L. (6)",
       "player2": "Gliga A.",
-      "odds1": null,
-      "odds2": null,
+      "odds1": 1.02,
+      "odds2": 10.0,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Soma Bay 2 challenger",
+      "time": "10:05",
+      "player1": "Manukyan V. (11)",
+      "player2": "Radovanovic T.",
+      "odds1": 1.14,
+      "odds2": 5.03,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Soma Bay 2 challenger",
+      "time": "10:05",
+      "player1": "Marek W. (10)",
+      "player2": "Reilly F.",
+      "odds1": 1.02,
+      "odds2": 11.37,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Trnava challenger",
+      "time": "10:05",
+      "player1": "Simundza J. (4)",
+      "player2": "Hausberger G.",
+      "odds1": 1.12,
+      "odds2": 5.55,
       "tour": "ATP"
     },
     {
       "tournament": "Ankara challenger",
-      "time": "10:00",
-      "player1": "Faurel T. (3)",
-      "player2": "Duran T.",
-      "odds1": 1.49,
-      "odds2": 2.49,
+      "time": "10:10",
+      "player1": "Duran T.",
+      "player2": "Faurel T. (3)",
+      "odds1": 2.48,
+      "odds2": 1.5,
       "tour": "ATP"
     },
     {
       "tournament": "Soma Bay 2 challenger",
-      "time": "10:00",
-      "player1": "Radovanovic T.",
-      "player2": "Manukyan V. (11)",
-      "odds1": 5.07,
-      "odds2": 1.14,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Soma Bay 2 challenger",
-      "time": "10:00",
+      "time": "10:10",
       "player1": "Maute J. (4)",
       "player2": "Beaven J.",
-      "odds1": 1.5,
-      "odds2": 2.43,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Soma Bay 2 challenger",
-      "time": "10:00",
-      "player1": "Reilly F.",
-      "player2": "Marek W. (10)",
-      "odds1": 10.79,
-      "odds2": 1.02,
+      "odds1": 1.49,
+      "odds2": 2.48,
       "tour": "ATP"
     },
     {
       "tournament": "Trnava challenger",
-      "time": "10:00",
-      "player1": "Fekete J.",
-      "player2": "Bozemoj B. (11)",
-      "odds1": 2.95,
-      "odds2": 1.36,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Trnava challenger",
-      "time": "10:00",
-      "player1": "Simundza J. (4)",
-      "player2": "Hausberger G.",
-      "odds1": 1.12,
-      "odds2": 5.73,
+      "time": "10:10",
+      "player1": "Bozemoj B. (11)",
+      "player2": "Fekete J.",
+      "odds1": 1.35,
+      "odds2": 2.96,
       "tour": "ATP"
     },
     {
       "tournament": "Hersonissos 7 challenger",
-      "time": "10:30",
+      "time": "10:20",
       "player1": "Lopez Morillo I. (1)",
       "player2": "Mitalas G.",
       "odds1": 1.01,
-      "odds2": 22.46,
+      "odds2": 21.46,
       "tour": "ATP"
     },
     {
       "tournament": "Hersonissos 7 challenger",
       "time": "10:30",
-      "player1": "Kypriotis E.",
-      "player2": "Bilardo J. (8)",
-      "odds1": 3.89,
-      "odds2": 1.22,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Hersonissos 7 challenger",
-      "time": "10:30",
-      "player1": "Rolland D.",
-      "player2": "Curras Abasolo T. (7)",
-      "odds1": 1.87,
-      "odds2": 1.84,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Hersonissos 7 challenger",
-      "time": "10:30",
-      "player1": "Castagnola L. (5)",
-      "player2": "Kajin K.",
-      "odds1": 1.17,
-      "odds2": 4.57,
+      "player1": "Curras Abasolo T. (7)",
+      "player2": "Rolland D.",
+      "odds1": 1.84,
+      "odds2": 1.87,
       "tour": "ATP"
     },
     {
@@ -187,170 +169,125 @@
       "time": "10:40",
       "player1": "Pieleanu R. (5)",
       "player2": "Coman A.",
-      "odds1": 1.24,
-      "odds2": 3.71,
+      "odds1": 1.23,
+      "odds2": 3.76,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Hersonissos 7 challenger",
+      "time": "11:00",
+      "player1": "Castagnola L. (5)",
+      "player2": "Kajin K.",
+      "odds1": 1.17,
+      "odds2": 4.58,
       "tour": "ATP"
     },
     {
       "tournament": "Monastir 2 challenger",
-      "time": "11:00",
-      "player1": "Debru G.",
-      "player2": "Tabacco G.",
-      "odds1": 1.38,
-      "odds2": 2.92,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Chisinau 2 challenger",
-      "time": "11:00",
-      "player1": "Genier T.",
-      "player2": "Okonkwo O. (12)",
-      "odds1": 3.5,
-      "odds2": 1.27,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Chisinau 2 challenger",
-      "time": "11:00",
-      "player1": "Melnic V.",
-      "player2": "Klok D. (10)",
-      "odds1": 1.32,
-      "odds2": 3.05,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Soma Bay 2 challenger",
-      "time": "11:30",
-      "player1": "Sciahbasi M. (3)",
-      "player2": "Agostini S.",
-      "odds1": 1.05,
-      "odds2": 8.38,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Soma Bay 2 challenger",
-      "time": "11:30",
-      "player1": "Zhukov M. (5)",
-      "player2": "Aunion P.",
-      "odds1": 1.51,
-      "odds2": 2.42,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Soma Bay 2 challenger",
-      "time": "11:30",
-      "player1": "Garbero F.",
-      "player2": "Hignett L. (12)",
-      "odds1": 2.17,
-      "odds2": 1.56,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Trnava challenger",
-      "time": "11:30",
-      "player1": "Young G. (1)",
-      "player2": "Blazka D.",
-      "odds1": 1.01,
-      "odds2": 19.15,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Trnava challenger",
-      "time": "11:30",
-      "player1": "Pel S.",
-      "player2": "Vrbensky M. (7)",
-      "odds1": 8.99,
-      "odds2": 1.04,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Hersonissos 7 challenger",
-      "time": "12:00",
-      "player1": "Pietri B. (2)",
-      "player2": "Schinas S.",
-      "odds1": 1.01,
-      "odds2": 14.25,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Hersonissos 7 challenger",
-      "time": "12:00",
-      "player1": "Raquillet L. (3)",
-      "player2": "Whitehouse M.",
-      "odds1": 1.19,
-      "odds2": 4.14,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Hersonissos 7 challenger",
-      "time": "12:00",
-      "player1": "Jones M. (4)",
-      "player2": "Tarrio Ponte A.",
-      "odds1": 1.04,
-      "odds2": 9.02,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Hersonissos 7 challenger",
-      "time": "12:00",
-      "player1": "Volpi G.",
-      "player2": "Fondriest M. (11)",
-      "odds1": 2.71,
-      "odds2": 1.41,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Chisinau 2 challenger",
-      "time": "12:30",
-      "player1": "Mackinlay J.",
-      "player2": "Jones B. (9)",
-      "odds1": 2.83,
+      "time": "11:15",
+      "player1": "Tabacco G.",
+      "player2": "Debru G.",
+      "odds1": 2.92,
       "odds2": 1.38,
       "tour": "ATP"
     },
     {
       "tournament": "Chisinau 2 challenger",
-      "time": "12:30",
-      "player1": "Guna R. (3)",
-      "player2": "Ilkel C.",
-      "odds1": 1.39,
-      "odds2": 2.76,
+      "time": "11:20",
+      "player1": "Melnic V.",
+      "player2": "Klok D. (10)",
+      "odds1": 1.33,
+      "odds2": 3.1,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Soma Bay 2 challenger",
+      "time": "11:40",
+      "player1": "Sciahbasi M. (3)",
+      "player2": "Agostini S.",
+      "odds1": 1.05,
+      "odds2": 8.44,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Trnava challenger",
+      "time": "11:45",
+      "player1": "Vrbensky M. (7)",
+      "player2": "Pel S.",
+      "odds1": 1.04,
+      "odds2": 9.53,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Hersonissos 7 challenger",
+      "time": "11:50",
+      "player1": "Fondriest M. (11)",
+      "player2": "Volpi G.",
+      "odds1": 1.4,
+      "odds2": 2.73,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Soma Bay 2 challenger",
+      "time": "11:50",
+      "player1": "Garbero F.",
+      "player2": "Hignett L. (12)",
+      "odds1": 2.2,
+      "odds2": 1.6,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Soma Bay 2 challenger",
+      "time": "11:55",
+      "player1": "Zhukov M. (5)",
+      "player2": "Aunion P.",
+      "odds1": 1.6,
+      "odds2": 2.22,
       "tour": "ATP"
     },
     {
       "tournament": "Chisinau 2 challenger",
-      "time": "12:30",
+      "time": "12:00",
       "player1": "Frydrych V.",
       "player2": "Colombo A. (8)",
-      "odds1": 3.08,
-      "odds2": 1.34,
+      "odds1": 3.0,
+      "odds2": 1.35,
       "tour": "ATP"
     },
     {
       "tournament": "Chisinau 2 challenger",
-      "time": "13:00",
-      "player1": "Gonzalez Fernandez M. (1)",
-      "player2": "Malirz K.",
-      "odds1": 1.1,
-      "odds2": 6.02,
+      "time": "12:10",
+      "player1": "Okonkwo O. (12)",
+      "player2": "Genier T.",
+      "odds1": 1.27,
+      "odds2": 3.48,
       "tour": "ATP"
     },
     {
-      "tournament": "Soma Bay 2 challenger",
-      "time": "13:00",
-      "player1": "Szymkowiak K. (2)",
-      "player2": "Kirilov B.",
-      "odds1": 1.02,
-      "odds2": 20.0,
+      "tournament": "Hersonissos 7 challenger",
+      "time": "12:30",
+      "player1": "Bilardo J. (8)",
+      "player2": "Kypriotis E.",
+      "odds1": 1.23,
+      "odds2": 3.91,
       "tour": "ATP"
     },
     {
-      "tournament": "Soma Bay 2 challenger",
+      "tournament": "Hersonissos 7 challenger",
+      "time": "12:45",
+      "player1": "Raquillet L. (3)",
+      "player2": "Whitehouse M.",
+      "odds1": 1.19,
+      "odds2": 4.37,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Hersonissos 7 challenger",
       "time": "13:00",
-      "player1": "Vasa I. (6)",
-      "player2": "Chekhov A.",
-      "odds1": 1.33,
-      "odds2": 3.07,
+      "player1": "Jones M. (4)",
+      "player2": "Tarrio Ponte A.",
+      "odds1": 1.04,
+      "odds2": 9.48,
       "tour": "ATP"
     },
     {
@@ -358,22 +295,76 @@
       "time": "13:00",
       "player1": "Ehab M.",
       "player2": "Ibrahim K. (8)",
-      "odds1": 2.73,
-      "odds2": 1.4,
+      "odds1": 2.8,
+      "odds2": 1.39,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Chisinau 2 challenger",
+      "time": "13:10",
+      "player1": "Jones B. (9)",
+      "player2": "Mackinlay J.",
+      "odds1": 1.31,
+      "odds2": 3.19,
       "tour": "ATP"
     },
     {
       "tournament": "Trnava challenger",
-      "time": "13:00",
-      "player1": "Kisantal B.",
-      "player2": "Recek D. (9)",
-      "odds1": 4.13,
-      "odds2": 1.2,
+      "time": "13:15",
+      "player1": "Young G. (1)",
+      "player2": "Blazka D.",
+      "odds1": 1.02,
+      "odds2": 22.32,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Hersonissos 7 challenger",
+      "time": "13:30",
+      "player1": "Pujol Navarro B. (12)",
+      "player2": "Uzhylovsky V.",
+      "odds1": 1.04,
+      "odds2": 15.73,
       "tour": "ATP"
     },
     {
       "tournament": "Trnava challenger",
-      "time": "13:00",
+      "time": "13:30",
+      "player1": "Recek D. (9)",
+      "player2": "Kisantal B.",
+      "odds1": 1.2,
+      "odds2": 4.12,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Soma Bay 2 challenger",
+      "time": "13:45",
+      "player1": "Szymkowiak K. (2)",
+      "player2": "Kirilov B.",
+      "odds1": 1.01,
+      "odds2": 23.14,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Hersonissos 7 challenger",
+      "time": "13:55",
+      "player1": "Pietri B. (2)",
+      "player2": "Schinas S.",
+      "odds1": 1.01,
+      "odds2": 19.36,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Trnava challenger",
+      "time": "14:10",
+      "player1": "Savano M. (10)",
+      "player2": "Talajka T.",
+      "odds1": 1.06,
+      "odds2": 8.1,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Trnava challenger",
+      "time": "14:20",
       "player1": "Borisiouk M. (5)",
       "player2": "Krajcovic T.",
       "odds1": null,
@@ -381,102 +372,138 @@
       "tour": "ATP"
     },
     {
+      "tournament": "Soma Bay 2 challenger",
+      "time": "14:30",
+      "player1": "Vasa I. (6)",
+      "player2": "Chekhov A.",
+      "odds1": 1.33,
+      "odds2": 3.14,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Chisinau 2 challenger",
+      "time": "14:35",
+      "player1": "Guna R. (3)",
+      "player2": "Ilkel C.",
+      "odds1": 1.4,
+      "odds2": 2.76,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Chisinau 2 challenger",
+      "time": "15:05",
+      "player1": "Sheehy J. (2)",
+      "player2": "Jovanovic P.",
+      "odds1": 2.13,
+      "odds2": 1.65,
+      "tour": "ATP"
+    },
+    {
       "tournament": "Trnava challenger",
-      "time": "13:00",
-      "player1": "Talajka T.",
-      "player2": "Savano M. (10)",
-      "odds1": 8.03,
+      "time": "15:15",
+      "player1": "Paldanius O. (2)",
+      "player2": "Poritskyy A.",
+      "odds1": 1.02,
+      "odds2": 12.21,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Davis Cup",
+      "time": "15:20",
+      "player1": "Musetti L.",
+      "player2": "Jodar R.",
+      "odds1": 2.04,
+      "odds2": 1.76,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Soma Bay 2 challenger",
+      "time": "15:30",
+      "player1": "Dal Zilio B.",
+      "player2": "Papa C. (9)",
+      "odds1": 9.19,
       "odds2": 1.05,
       "tour": "ATP"
     },
     {
-      "tournament": "Hersonissos 7 challenger",
-      "time": "13:30",
-      "player1": "Uzhylovsky V.",
-      "player2": "Pujol Navarro B. (12)",
-      "odds1": 6.13,
-      "odds2": 1.04,
+      "tournament": "Trnava challenger",
+      "time": "15:30",
+      "player1": "Sperle J. (3)",
+      "player2": "Ambarzumjan E.",
+      "odds1": 1.1,
+      "odds2": 6.27,
       "tour": "ATP"
     },
     {
       "tournament": "Chisinau 2 challenger",
-      "time": "14:00",
-      "player1": "Ozdemir S.",
-      "player2": "Talan Lopatic L. (7)",
-      "odds1": 4.33,
-      "odds2": 1.18,
+      "time": "15:45",
+      "player1": "Gonzalez Fernandez M. (1)",
+      "player2": "Malirz K.",
+      "odds1": 1.13,
+      "odds2": 5.35,
       "tour": "ATP"
     },
     {
-      "tournament": "Chisinau 2 challenger",
-      "time": "14:00",
-      "player1": "Sheehy J. (2)",
-      "player2": "Jovanovic P.",
-      "odds1": 1.91,
-      "odds2": 1.81,
+      "tournament": "Bogotá challenger",
+      "time": "16:05",
+      "player1": "Perez B.",
+      "player2": "Rengifo F. (7)",
+      "odds1": 3.82,
+      "odds2": 1.23,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Bogotá challenger",
+      "time": "16:05",
+      "player1": "Trujillo Hernandez J.",
+      "player2": "Hollender N. (11)",
+      "odds1": 1.76,
+      "odds2": 1.96,
       "tour": "ATP"
     },
     {
       "tournament": "Soma Bay 2 challenger",
-      "time": "14:30",
+      "time": "16:05",
       "player1": "Sharma A.",
       "player2": "Agafonov E. (7)",
-      "odds1": 11.99,
+      "odds1": 12.64,
       "odds2": 1.03,
       "tour": "ATP"
     },
     {
-      "tournament": "Soma Bay 2 challenger",
-      "time": "14:30",
-      "player1": "Dal Zilio B.",
-      "player2": "Papa C. (9)",
-      "odds1": 8.2,
-      "odds2": 1.04,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Trnava challenger",
-      "time": "14:30",
-      "player1": "Paldanius O. (2)",
-      "player2": "Poritskyy A.",
-      "odds1": 1.02,
-      "odds2": 14.44,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Trnava challenger",
-      "time": "14:30",
-      "player1": "Molchanov D.",
-      "player2": "Juszczak P. (12)",
-      "odds1": 1.2,
+      "tournament": "Temuco challenger",
+      "time": "16:05",
+      "player1": "Ortiz Gamonal D.",
+      "player2": "Dreycopp I. (10)",
+      "odds1": 12.46,
       "odds2": 1.02,
       "tour": "ATP"
     },
     {
-      "tournament": "Trnava challenger",
-      "time": "14:30",
-      "player1": "Braynin A. (6)",
-      "player2": "Tiutchenko A.",
-      "odds1": 1.11,
-      "odds2": 5.94,
+      "tournament": "Bogotá challenger",
+      "time": "16:10",
+      "player1": "Rodriguez C.",
+      "player2": "Alvarado P. (12)",
+      "odds1": 1.29,
+      "odds2": 3.2,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Temuco challenger",
+      "time": "16:10",
+      "player1": "Galarraga M.",
+      "player2": "Arias B. (9)",
+      "odds1": 3.84,
+      "odds2": 1.22,
       "tour": "ATP"
     },
     {
       "tournament": "Trnava challenger",
-      "time": "16:00",
-      "player1": "Sperle J. (3)",
-      "player2": "Ambarzumjan E.",
-      "odds1": 1.08,
-      "odds2": 5.97,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Trnava challenger",
-      "time": "16:00",
+      "time": "16:20",
       "player1": "Homola P.",
       "player2": "Baum S. (8)",
-      "odds1": 3.26,
-      "odds2": 1.3,
+      "odds1": 3.43,
+      "odds2": 1.28,
       "tour": "ATP"
     },
     {
@@ -484,8 +511,35 @@
       "time": "16:30",
       "player1": "La Serna J. (4)",
       "player2": "Meligeni Rodrigues Alves F.",
-      "odds1": 2.19,
-      "odds2": 1.61,
+      "odds1": 2.18,
+      "odds2": 1.62,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Trnava challenger",
+      "time": "16:30",
+      "player1": "Braynin A. (6)",
+      "player2": "Tiutchenko A.",
+      "odds1": 1.12,
+      "odds2": 5.58,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Chisinau 2 challenger",
+      "time": "16:45",
+      "player1": "Ozdemir S.",
+      "player2": "Talan Lopatic L. (7)",
+      "odds1": 4.15,
+      "odds2": 1.2,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Trnava challenger",
+      "time": "17:00",
+      "player1": "Molchanov D.",
+      "player2": "Juszczak P. (12)",
+      "odds1": 4.01,
+      "odds2": 1.23,
       "tour": "ATP"
     },
     {
@@ -493,17 +547,152 @@
       "time": "17:00",
       "player1": "Erjavec V. (8)",
       "player2": "Maristany Zuleta De Reales G. (6)",
-      "odds1": 2.49,
+      "odds1": 2.51,
       "odds2": 1.5,
       "tour": "WTA"
+    },
+    {
+      "tournament": "Davis Cup",
+      "time": "17:15",
+      "player1": "Cobolli F.",
+      "player2": "Alcaraz C.",
+      "odds1": 11.2,
+      "odds2": 1.04,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Bogotá challenger",
+      "time": "17:30",
+      "player1": "Tenti F. (5)",
+      "player2": "Serrano S.",
+      "odds1": 1.06,
+      "odds2": 7.89,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Bogotá challenger",
+      "time": "17:30",
+      "player1": "Ganesan A. (6)",
+      "player2": "Urrea A.",
+      "odds1": 1.09,
+      "odds2": 6.57,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Bogotá challenger",
+      "time": "17:30",
+      "player1": "Beltran Rubio M.",
+      "player2": "Voelzke G. (8)",
+      "odds1": 6.98,
+      "odds2": 1.08,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Temuco challenger",
+      "time": "17:30",
+      "player1": "Leite W. (3)",
+      "player2": "Rebolledo Renjifo N.",
+      "odds1": 1.07,
+      "odds2": 6.78,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Temuco challenger",
+      "time": "17:30",
+      "player1": "Martinez T. (4)",
+      "player2": "Vasquez Gehrke A.",
+      "odds1": 1.84,
+      "odds2": 1.88,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Temuco challenger",
+      "time": "17:30",
+      "player1": "Olivero M.",
+      "player2": "Monferrer E. (7)",
+      "odds1": 3.38,
+      "odds2": 1.27,
+      "tour": "ATP"
     },
     {
       "tournament": "San Salvador challenger",
       "time": "19:00",
       "player1": "Legout T. (1)",
       "player2": "Alvarez Valdes L.",
-      "odds1": 1.49,
-      "odds2": 2.26,
+      "odds1": 1.51,
+      "odds2": 2.42,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Bogotá challenger",
+      "time": "19:00",
+      "player1": "Castaneda Moncada J.",
+      "player2": "Bernard A. (10)",
+      "odds1": 9.4,
+      "odds2": 1.04,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Bogotá challenger",
+      "time": "19:00",
+      "player1": "Oliveira B.",
+      "player2": "Hernandez Ramirez S. (9)",
+      "odds1": 2.48,
+      "odds2": 1.49,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Temuco challenger",
+      "time": "19:20",
+      "player1": "Villalon N. (2)",
+      "player2": "Perez Mora B.",
+      "odds1": 1.12,
+      "odds2": 5.52,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Temuco challenger",
+      "time": "19:20",
+      "player1": "Nefve A. (5)",
+      "player2": "Blando J.",
+      "odds1": 1.06,
+      "odds2": 8.03,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Temuco challenger",
+      "time": "19:20",
+      "player1": "Carou I.",
+      "player2": "Fernandez Flores D. (11)",
+      "odds1": 2.93,
+      "odds2": 1.35,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Temuco challenger",
+      "time": "20:50",
+      "player1": "Aguilar Cardozo F. (6)",
+      "player2": "Costa Goncalves V.",
+      "odds1": 1.03,
+      "odds2": 9.89,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Temuco challenger",
+      "time": "20:50",
+      "player1": "Fradkin J.",
+      "player2": "Zeballos F. (8)",
+      "odds1": 2.35,
+      "odds2": 1.55,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Temuco challenger",
+      "time": "20:50",
+      "player1": "Bataljin L.",
+      "player2": "Becerra Otarola I. (12)",
+      "odds1": 5.05,
+      "odds2": 1.12,
       "tour": "ATP"
     }
   ]
