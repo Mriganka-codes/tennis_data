@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-08T01:26:14.091010",
-  "count": 61,
+  "last_updated": "2026-12-08T17:46:32.152391",
+  "count": 72,
   "matches": [
     {
       "tournament": "Rio de Janeiro challenger",
@@ -13,34 +13,43 @@
     },
     {
       "tournament": "Nonthaburi 3 challenger",
-      "time": "04:00",
+      "time": "04:05",
       "player1": "Dellavedova M. (1)",
       "player2": "Vales A.",
-      "odds1": 1.35,
-      "odds2": 3.05,
+      "odds1": 1.34,
+      "odds2": 3.07,
       "tour": "ATP"
     },
     {
       "tournament": "Nonthaburi 3 challenger",
-      "time": "04:00",
-      "player1": "Moriya H.",
-      "player2": "Bax F. (3)",
-      "odds1": 1.67,
-      "odds2": 2.11,
+      "time": "04:10",
+      "player1": "Bax F. (3)",
+      "player2": "Moriya H.",
+      "odds1": 2.11,
+      "odds2": 1.66,
       "tour": "ATP"
     },
     {
       "tournament": "Nonthaburi 3 challenger",
-      "time": "04:00",
-      "player1": "Delaney J. (6)",
-      "player2": "Hong S.",
-      "odds1": 3.25,
-      "odds2": 1.3,
+      "time": "04:10",
+      "player1": "Hong S.",
+      "player2": "Delaney J. (6)",
+      "odds1": 1.31,
+      "odds2": 3.25,
       "tour": "ATP"
     },
     {
       "tournament": "Nonthaburi 3 challenger",
-      "time": "05:30",
+      "time": "06:05",
+      "player1": "Sharipov M. (2)",
+      "player2": "Johnson S.",
+      "odds1": 1.55,
+      "odds2": 2.33,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Nonthaburi 3 challenger",
+      "time": "06:55",
       "player1": "Demin Y. (7)",
       "player2": "Simundza J.",
       "odds1": 1.48,
@@ -49,488 +58,551 @@
     },
     {
       "tournament": "Nonthaburi 3 challenger",
-      "time": "05:30",
+      "time": "07:00",
       "player1": "Purcell M.",
       "player2": "Trotter J.",
-      "odds1": 1.31,
-      "odds2": 3.23,
+      "odds1": 1.36,
+      "odds2": 3.05,
       "tour": "ATP"
     },
     {
       "tournament": "Nonthaburi 3 challenger",
-      "time": "06:00",
-      "player1": "Johnson S.",
-      "player2": "Sharipov M. (2)",
-      "odds1": 2.31,
-      "odds2": 1.56,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Nonthaburi 3 challenger",
-      "time": "07:00",
-      "player1": "Sach T.",
-      "player2": "Hoole C.",
-      "odds1": 2.37,
-      "odds2": 1.53,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Nonthaburi 3 challenger",
-      "time": "07:00",
-      "player1": "Dev S.",
-      "player2": "Cui J. (8)",
-      "odds1": 6.12,
-      "odds2": 1.1,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Nonthaburi 3 challenger",
-      "time": "07:00",
+      "time": "08:05",
       "player1": "Peliwo F.",
       "player2": "Sornlaksup P.",
-      "odds1": 1.85,
-      "odds2": 2.01,
+      "odds1": 1.83,
+      "odds2": 2.04,
       "tour": "ATP"
     },
     {
       "tournament": "Nonthaburi 3 challenger",
-      "time": "08:30",
+      "time": "08:55",
+      "player1": "Cui J. (8)",
+      "player2": "Dev S.",
+      "odds1": 1.09,
+      "odds2": 6.59,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Copenhagen challenger",
+      "time": "10:10",
+      "player1": "Miyoshi K.",
+      "player2": "Arnaboldi F.",
+      "odds1": 1.23,
+      "odds2": 3.92,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Copenhagen challenger",
+      "time": "10:10",
+      "player1": "Pieleanu R.",
+      "player2": "Inchauspe P.",
+      "odds1": 2.88,
+      "odds2": 1.38,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Nonthaburi 3 challenger",
+      "time": "10:15",
+      "player1": "Hoole C.",
+      "player2": "Sach T.",
+      "odds1": 1.53,
+      "odds2": 2.39,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Nonthaburi 3 challenger",
+      "time": "10:15",
       "player1": "Samrej K. (4)",
       "player2": "Castelnuovo L.",
-      "odds1": 1.6,
+      "odds1": 1.61,
       "odds2": 2.2,
       "tour": "ATP"
     },
     {
       "tournament": "Nonthaburi 3 challenger",
-      "time": "08:30",
+      "time": "10:50",
       "player1": "Honda N.",
       "player2": "Matsuda K.",
       "odds1": 1.72,
-      "odds2": 2.03,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Rio de Janeiro challenger",
-      "time": "10:00",
-      "player1": "Boscardin Dias P. (3)",
-      "player2": "Storck Franca L.",
-      "odds1": 1.26,
-      "odds2": 3.61,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Rio de Janeiro challenger",
-      "time": "10:00",
-      "player1": "Gomez F. (5)",
-      "player2": "Cigarran T.",
-      "odds1": 1.2,
-      "odds2": 4.26,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Rio de Janeiro challenger",
-      "time": "10:00",
-      "player1": "Orlov V.",
-      "player2": "Ribero F.",
-      "odds1": 1.31,
-      "odds2": 3.22,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Rio de Janeiro challenger",
-      "time": "10:00",
-      "player1": "Barranco Cosano J.",
-      "player2": "Aguilar Cardozo J. (2)",
-      "odds1": 2.44,
-      "odds2": 1.51,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Rio de Janeiro challenger",
-      "time": "10:00",
-      "player1": "Roca Batalla O. (1)",
-      "player2": "Dutra da Silva D.",
-      "odds1": 1.13,
-      "odds2": 5.26,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Rio de Janeiro challenger",
-      "time": "10:00",
-      "player1": "Lino C.",
-      "player2": "Kicker N. (6)",
-      "odds1": 14.03,
-      "odds2": 1.02,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Rio de Janeiro challenger",
-      "time": "10:00",
-      "player1": "Huertas Del Pino C.",
-      "player2": "Villanueva G. (4)",
-      "odds1": 3.01,
-      "odds2": 1.34,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Copenhagen challenger",
-      "time": "10:00",
-      "player1": "Arnaboldi F.",
-      "player2": "Miyoshi K.",
-      "odds1": 3.91,
-      "odds2": 1.23,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Copenhagen challenger",
-      "time": "10:00",
-      "player1": "Pieleanu R.",
-      "player2": "Inchauspe P.",
-      "odds1": 2.84,
-      "odds2": 1.38,
+      "odds2": 2.04,
       "tour": "ATP"
     },
     {
       "tournament": "Trnava 2 challenger",
-      "time": "11:00",
-      "player1": "Lanik T.",
-      "player2": "Makk P.",
-      "odds1": 3.82,
-      "odds2": 1.24,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Trnava 2 challenger",
-      "time": "11:00",
+      "time": "11:10",
       "player1": "Ivanov I. (9)",
       "player2": "Vasa I.",
       "odds1": 1.21,
-      "odds2": 4.06,
+      "odds2": 4.16,
       "tour": "ATP"
     },
     {
       "tournament": "Trnava 2 challenger",
-      "time": "11:00",
+      "time": "11:10",
       "player1": "Ghibaudo A.",
       "player2": "Sels J.",
-      "odds1": 1.46,
-      "odds2": 2.56,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Copenhagen challenger",
-      "time": "11:30",
-      "player1": "Gadamauri B. (4)",
-      "player2": "Blancaneaux G.",
-      "odds1": 1.7,
-      "odds2": 2.07,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Copenhagen challenger",
-      "time": "11:30",
-      "player1": "Vasami J.",
-      "player2": "Pieczonka F.",
-      "odds1": 2.95,
-      "odds2": 1.36,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Monastir 3 challenger",
-      "time": "11:45",
-      "player1": "Perez Contri S.",
-      "player2": "Echeverria J.",
-      "odds1": 2.25,
-      "odds2": 1.6,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Monastir 3 challenger",
-      "time": "11:45",
-      "player1": "Balshaw F. (1)",
-      "player2": "Potenza L.",
-      "odds1": 1.56,
-      "odds2": 2.28,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Monastir 3 challenger",
-      "time": "11:45",
-      "player1": "Ovcharenko O.",
-      "player2": "Tabacco F.",
       "odds1": 1.49,
-      "odds2": 2.46,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Trnava 2 challenger",
-      "time": "12:30",
-      "player1": "Sperle J.",
-      "player2": "Brunclik P.",
-      "odds1": 3.5,
-      "odds2": 1.27,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Trnava 2 challenger",
-      "time": "12:30",
-      "player1": "Krajci M.",
-      "player2": "Gengel M. (8)",
-      "odds1": 1.71,
-      "odds2": 1.98,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Trnava 2 challenger",
-      "time": "12:30",
-      "player1": "Paldanius O.",
-      "player2": "Loge J. (7)",
-      "odds1": 1.48,
-      "odds2": 2.42,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Copenhagen challenger",
-      "time": "13:00",
-      "player1": "Marrero Curbelo I.",
-      "player2": "Forejtek J. (6)",
-      "odds1": 5.67,
-      "odds2": 1.12,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Copenhagen challenger",
-      "time": "13:00",
-      "player1": "Cazaux A.",
-      "player2": "Alkaya M.",
-      "odds1": 1.21,
-      "odds2": 4.01,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Monastir 3 challenger",
-      "time": "13:15",
-      "player1": "Hussey G. (5)",
-      "player2": "Bennani K.",
-      "odds1": 1.56,
-      "odds2": 2.3,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Monastir 3 challenger",
-      "time": "13:15",
-      "player1": "Tabacco G.",
-      "player2": "Bertrand R.",
-      "odds1": 1.66,
-      "odds2": 2.1,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Monastir 3 challenger",
-      "time": "13:15",
-      "player1": "Jade D.",
-      "player2": "Broska F. (4)",
-      "odds1": 1.47,
       "odds2": 2.49,
       "tour": "ATP"
     },
     {
-      "tournament": "Rio de Janeiro challenger",
-      "time": "14:00",
-      "player1": "Zanellato N.",
-      "player2": "Janvier M.",
-      "odds1": 2.07,
-      "odds2": 1.7,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Rio de Janeiro challenger",
-      "time": "14:00",
-      "player1": "Leite W.",
-      "player2": "Saraiva Dos Santos P.",
-      "odds1": 2.81,
-      "odds2": 1.39,
-      "tour": "ATP"
-    },
-    {
       "tournament": "Trnava 2 challenger",
-      "time": "14:00",
-      "player1": "Pokorny L.",
-      "player2": "Sanchez Martinez B.",
-      "odds1": 1.92,
-      "odds2": 1.8,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Trnava 2 challenger",
-      "time": "14:00",
-      "player1": "Ehrenschneider N.",
-      "player2": "Gima S.",
-      "odds1": 1.52,
-      "odds2": 2.4,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Trnava 2 challenger",
-      "time": "14:00",
-      "player1": "Rottoli L.",
-      "player2": "Debru G. (10)",
-      "odds1": 4.4,
-      "odds2": 1.19,
+      "time": "11:10",
+      "player1": "Makk P.",
+      "player2": "Lanik T.",
+      "odds1": 1.24,
+      "odds2": 3.8,
       "tour": "ATP"
     },
     {
       "tournament": "Copenhagen challenger",
-      "time": "14:30",
-      "player1": "Geerts M.",
-      "player2": "Monday J.",
-      "odds1": 2.77,
-      "odds2": 1.4,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Copenhagen challenger",
-      "time": "14:30",
-      "player1": "Rejchtman Vinciguerra W.",
-      "player2": "Friberg K.",
-      "odds1": 2.85,
-      "odds2": 1.38,
+      "time": "11:35",
+      "player1": "Gadamauri B. (4)",
+      "player2": "Blancaneaux G.",
+      "odds1": 1.7,
+      "odds2": 2.08,
       "tour": "ATP"
     },
     {
       "tournament": "Monastir 3 challenger",
-      "time": "14:45",
-      "player1": "Coulibaly E. (8)",
-      "player2": "Ajdukovic D.",
-      "odds1": 1.87,
-      "odds2": 1.82,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Monastir 3 challenger",
-      "time": "14:45",
-      "player1": "Kelm Y.",
-      "player2": "Carballes Baena R. (2)",
-      "odds1": 2.0,
-      "odds2": 1.74,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Monastir 3 challenger",
-      "time": "14:45",
-      "player1": "Carboni L.",
-      "player2": "Misolic F.",
-      "odds1": 2.88,
-      "odds2": 1.37,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Trnava 2 challenger",
-      "time": "15:30",
-      "player1": "Martin A.",
-      "player2": "McHugh A.",
-      "odds1": 2.6,
-      "odds2": 1.44,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "La Paz challenger",
-      "time": "16:00",
-      "player1": "Andrade Da Silva L.",
-      "player2": "Cuellar Lorberg A.",
-      "odds1": 1.18,
-      "odds2": 4.48,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Monastir 3 challenger",
-      "time": "16:15",
-      "player1": "Ouakaa A.",
-      "player2": "Piatti R.",
-      "odds1": 1.22,
-      "odds2": 4.0,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Monastir 3 challenger",
-      "time": "16:15",
-      "player1": "Xilas I.",
-      "player2": "Martin Manzano J.",
-      "odds1": 1.42,
-      "odds2": 2.68,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Monastir 3 challenger",
-      "time": "16:15",
-      "player1": "Barroso Campos A.",
-      "player2": "Bailly G.",
-      "odds1": 3.67,
-      "odds2": 1.23,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Copenhagen challenger",
-      "time": "17:00",
-      "player1": "Poulsen O.",
-      "player2": "De Jonge D.",
-      "odds1": 2.41,
-      "odds2": 1.51,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "La Paz challenger",
-      "time": "17:30",
-      "player1": "Zeballos F.",
-      "player2": "Alves M. (7)",
-      "odds1": 7.5,
-      "odds2": 1.07,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "La Paz challenger",
-      "time": "17:30",
-      "player1": "Dickerson R.",
-      "player2": "Agamenone F. (5)",
-      "odds1": 4.83,
-      "odds2": 1.16,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Copenhagen challenger",
-      "time": "18:30",
-      "player1": "Milev Y.",
-      "player2": "Holmgren A. (2)",
-      "odds1": 5.11,
-      "odds2": 1.14,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "La Paz challenger",
-      "time": "19:00",
-      "player1": "Aboian V. (1)",
-      "player2": "Dellien M.",
+      "time": "12:10",
+      "player1": "Balshaw F. (1)",
+      "player2": "Potenza L.",
       "odds1": 1.53,
       "odds2": 2.4,
       "tour": "ATP"
     },
     {
-      "tournament": "La Paz challenger",
-      "time": "19:00",
-      "player1": "Hernandez Serrano J.",
-      "player2": "Ambrogi L. (2)",
-      "odds1": 2.62,
-      "odds2": 1.44,
+      "tournament": "Monastir 3 challenger",
+      "time": "12:25",
+      "player1": "Perez Contri S.",
+      "player2": "Echeverria J.",
+      "odds1": 2.26,
+      "odds2": 1.59,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Monastir 3 challenger",
+      "time": "12:25",
+      "player1": "Bennani K.",
+      "player2": "Hussey G. (5)",
+      "odds1": 2.33,
+      "odds2": 1.55,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Trnava 2 challenger",
+      "time": "12:35",
+      "player1": "Krajci M.",
+      "player2": "Gengel M. (8)",
+      "odds1": 1.75,
+      "odds2": 1.99,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Copenhagen challenger",
+      "time": "12:40",
+      "player1": "Pieczonka F.",
+      "player2": "Vasami J.",
+      "odds1": 1.31,
+      "odds2": 3.26,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Trnava 2 challenger",
+      "time": "12:40",
+      "player1": "Paldanius O.",
+      "player2": "Loge J. (7)",
+      "odds1": 1.52,
+      "odds2": 2.41,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Trnava 2 challenger",
+      "time": "12:40",
+      "player1": "Brunclik P.",
+      "player2": "Sperle J.",
+      "odds1": 1.28,
+      "odds2": 3.45,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Copenhagen challenger",
+      "time": "13:15",
+      "player1": "Cazaux A.",
+      "player2": "Alkaya M.",
+      "odds1": 1.16,
+      "odds2": 4.74,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Copenhagen challenger",
+      "time": "13:20",
+      "player1": "Marrero Curbelo I.",
+      "player2": "Forejtek J. (6)",
+      "odds1": 5.86,
+      "odds2": 1.12,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Rio de Janeiro challenger",
+      "time": "14:10",
+      "player1": "Zanellato N.",
+      "player2": "Janvier M.",
+      "odds1": 1.97,
+      "odds2": 1.76,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Rio de Janeiro challenger",
+      "time": "14:10",
+      "player1": "Villanueva G. (4)",
+      "player2": "Huertas Del Pino C.",
+      "odds1": 1.34,
+      "odds2": 3.01,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Rio de Janeiro challenger",
+      "time": "14:10",
+      "player1": "Leite W.",
+      "player2": "Saraiva Dos Santos P.",
+      "odds1": 2.8,
+      "odds2": 1.39,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Monastir 3 challenger",
+      "time": "14:15",
+      "player1": "Carboni L.",
+      "player2": "Misolic F.",
+      "odds1": 2.93,
+      "odds2": 1.37,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Trnava 2 challenger",
+      "time": "14:20",
+      "player1": "Pokorny L.",
+      "player2": "Sanchez Martinez B.",
+      "odds1": 1.68,
+      "odds2": 2.1,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Trnava 2 challenger",
+      "time": "14:20",
+      "player1": "Ehrenschneider N.",
+      "player2": "Gima S.",
+      "odds1": 1.52,
+      "odds2": 2.42,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Monastir 3 challenger",
+      "time": "14:25",
+      "player1": "Bertrand R.",
+      "player2": "Tabacco G.",
+      "odds1": 2.13,
+      "odds2": 1.66,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Trnava 2 challenger",
+      "time": "14:30",
+      "player1": "Rottoli L.",
+      "player2": "Debru G. (10)",
+      "odds1": 4.22,
+      "odds2": 1.2,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Copenhagen challenger",
+      "time": "14:40",
+      "player1": "Rejchtman Vinciguerra W.",
+      "player2": "Friberg K.",
+      "odds1": 3.12,
+      "odds2": 1.34,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Copenhagen challenger",
+      "time": "14:45",
+      "player1": "Monday J.",
+      "player2": "Geerts M.",
+      "odds1": 1.41,
+      "odds2": 2.78,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Monastir 3 challenger",
+      "time": "15:30",
+      "player1": "Tabacco F.",
+      "player2": "Ovcharenko O.",
+      "odds1": 2.51,
+      "odds2": 1.49,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Monastir 3 challenger",
+      "time": "15:50",
+      "player1": "Ajdukovic D.",
+      "player2": "Coulibaly E. (8)",
+      "odds1": 1.85,
+      "odds2": 1.87,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Rio de Janeiro challenger",
+      "time": "15:50",
+      "player1": "Aguilar Cardozo F.",
+      "player2": "Sakamoto P.",
+      "odds1": 2.53,
+      "odds2": 1.48,
       "tour": "ATP"
     },
     {
       "tournament": "La Paz challenger",
-      "time": "20:30",
-      "player1": "Magadan A. (8)",
-      "player2": "Gomez J.",
+      "time": "16:05",
+      "player1": "Ganesan A.",
+      "player2": "Farjat T.",
+      "odds1": 1.65,
+      "odds2": 2.15,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "La Paz challenger",
+      "time": "16:05",
+      "player1": "Ficovich J. (6)",
+      "player2": "Perez B.",
+      "odds1": 1.07,
+      "odds2": 7.11,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "La Paz challenger",
+      "time": "16:10",
+      "player1": "Andrade Da Silva L.",
+      "player2": "Cuellar Lorberg A.",
+      "odds1": 1.18,
+      "odds2": 4.32,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Rio de Janeiro challenger",
+      "time": "16:10",
+      "player1": "Rodriguez Taverna S.",
+      "player2": "Cundom J.",
+      "odds1": 1.13,
+      "odds2": 5.45,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Trnava 2 challenger",
+      "time": "16:20",
+      "player1": "McHugh A.",
+      "player2": "Martin A.",
+      "odds1": 1.46,
+      "odds2": 2.6,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Rio de Janeiro challenger",
+      "time": "16:30",
+      "player1": "Ribeiro E. (7)",
+      "player2": "Loureiro J.",
+      "odds1": 1.18,
+      "odds2": 4.51,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Rio de Janeiro challenger",
+      "time": "17:10",
+      "player1": "Roca Batalla O. (1)",
+      "player2": "Dutra da Silva D.",
+      "odds1": 1.15,
+      "odds2": 4.75,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Copenhagen challenger",
+      "time": "17:10",
+      "player1": "De Jonge D.",
+      "player2": "Poulsen O.",
+      "odds1": 1.55,
+      "odds2": 2.32,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Monastir 3 challenger",
+      "time": "17:20",
+      "player1": "Barroso Campos A.",
+      "player2": "Bailly G.",
+      "odds1": 3.87,
+      "odds2": 1.22,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Monastir 3 challenger",
+      "time": "17:25",
+      "player1": "Ouakaa A.",
+      "player2": "Piatti R.",
+      "odds1": 1.2,
+      "odds2": 4.16,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "La Paz challenger",
+      "time": "17:30",
+      "player1": "Alves M. (7)",
+      "player2": "Zeballos F.",
+      "odds1": 1.07,
+      "odds2": 7.5,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Rio de Janeiro challenger",
+      "time": "17:30",
+      "player1": "Barranco Cosano J.",
+      "player2": "Aguilar Cardozo J. (2)",
+      "odds1": 2.48,
+      "odds2": 1.5,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Monastir 3 challenger",
+      "time": "17:40",
+      "player1": "Kelm Y.",
+      "player2": "Carballes Baena R. (2)",
+      "odds1": 2.02,
+      "odds2": 1.73,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Rio de Janeiro challenger",
+      "time": "18:20",
+      "player1": "Cunha J.",
+      "player2": "Goncalves Ceolin J.",
+      "odds1": 8.72,
+      "odds2": 1.05,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "La Paz challenger",
+      "time": "18:25",
+      "player1": "Bini V.",
+      "player2": "Haita S.",
+      "odds1": 5.8,
+      "odds2": 1.11,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "La Paz challenger",
+      "time": "18:30",
+      "player1": "Dickerson R.",
+      "player2": "Agamenone F. (5)",
+      "odds1": 4.86,
+      "odds2": 1.15,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Copenhagen challenger",
+      "time": "18:40",
+      "player1": "Milev Y.",
+      "player2": "Holmgren A. (2)",
+      "odds1": 5.19,
+      "odds2": 1.14,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "La Paz challenger",
+      "time": "18:50",
+      "player1": "Aboian V. (1)",
+      "player2": "Dellien M.",
+      "odds1": 1.54,
+      "odds2": 2.38,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Monastir 3 challenger",
+      "time": "18:55",
+      "player1": "Jade D.",
+      "player2": "Broska F. (4)",
+      "odds1": 1.42,
+      "odds2": 2.67,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Monastir 3 challenger",
+      "time": "19:00",
+      "player1": "Xilas I.",
+      "player2": "Martin Manzano J.",
+      "odds1": 1.41,
+      "odds2": 2.69,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Rio de Janeiro challenger",
+      "time": "19:00",
+      "player1": "Orlov V.",
+      "player2": "Ribero F.",
+      "odds1": 1.32,
+      "odds2": 3.22,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Rio de Janeiro challenger",
+      "time": "19:15",
+      "player1": "Guillen Meza A.",
+      "player2": "Remondy Pagotto V.",
+      "odds1": 1.17,
+      "odds2": 4.49,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "La Paz challenger",
+      "time": "19:45",
+      "player1": "Voelzke G.",
+      "player2": "Hollender N.",
+      "odds1": 1.67,
+      "odds2": 2.11,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "La Paz challenger",
+      "time": "20:00",
+      "player1": "Hernandez Serrano J.",
+      "player2": "Ambrogi L. (2)",
+      "odds1": 2.65,
+      "odds2": 1.44,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Rio de Janeiro challenger",
+      "time": "20:00",
+      "player1": "Boscardin Dias P. (3)",
+      "player2": "Storck Franca L.",
       "odds1": 1.26,
       "odds2": 3.62,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Rio de Janeiro challenger",
+      "time": "20:15",
+      "player1": "Gagliardo L.",
+      "player2": "Martinez T.",
+      "odds1": 1.37,
+      "odds2": 2.96,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Rio de Janeiro challenger",
+      "time": "20:45",
+      "player1": "Gomez F. (5)",
+      "player2": "Cigarran T.",
+      "odds1": 1.21,
+      "odds2": 4.18,
       "tour": "ATP"
     },
     {
@@ -539,7 +611,34 @@
       "player1": "Chopra K.",
       "player2": "Arias B.",
       "odds1": 1.34,
-      "odds2": 3.11,
+      "odds2": 3.13,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "La Paz challenger",
+      "time": "21:15",
+      "player1": "Brown P.",
+      "player2": "Fernandez B.",
+      "odds1": 5.12,
+      "odds2": 1.14,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "La Paz challenger",
+      "time": "21:30",
+      "player1": "Magadan A. (8)",
+      "player2": "Gomez J.",
+      "odds1": 1.26,
+      "odds2": 3.63,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Rio de Janeiro challenger",
+      "time": "21:30",
+      "player1": "Lino C.",
+      "player2": "Kicker N. (6)",
+      "odds1": 12.77,
+      "odds2": 1.02,
       "tour": "ATP"
     },
     {
@@ -547,8 +646,8 @@
       "time": "22:30",
       "player1": "Jarry N.",
       "player2": "Claverie L.",
-      "odds1": 1.19,
-      "odds2": 4.28,
+      "odds1": 1.21,
+      "odds2": 4.17,
       "tour": "ATP"
     }
   ]
