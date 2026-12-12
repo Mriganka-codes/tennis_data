@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T05:17:57.529621",
-  "count": 17,
+  "last_updated": "2026-12-12T21:42:07.191770",
+  "count": 19,
   "matches": [
     {
       "tournament": "Nonthaburi 3 challenger",
@@ -14,82 +14,64 @@
     {
       "tournament": "Nonthaburi 3 challenger",
       "time": "05:10",
-      "player1": "Jones M.",
-      "player2": "Purcell M.",
-      "odds1": 3.41,
-      "odds2": 1.29,
+      "player1": "Purcell M.",
+      "player2": "Jones M.",
+      "odds1": 1.29,
+      "odds2": 3.41,
       "tour": "ATP"
     },
     {
       "tournament": "Monastir 3 challenger",
-      "time": "11:00",
-      "player1": "Bennani K.",
-      "player2": "Carballes Baena R. (2)",
-      "odds1": 2.42,
-      "odds2": 1.52,
+      "time": "11:10",
+      "player1": "Carballes Baena R. (2)",
+      "player2": "Bennani K.",
+      "odds1": 1.51,
+      "odds2": 2.43,
       "tour": "ATP"
     },
     {
       "tournament": "Trnava 2 challenger",
-      "time": "11:00",
-      "player1": "Ivanov I. (9)",
-      "player2": "Karol M.",
-      "odds1": 2.19,
-      "odds2": 1.62,
+      "time": "11:10",
+      "player1": "Karol M.",
+      "player2": "Ivanov I. (9)",
+      "odds1": 1.65,
+      "odds2": 2.16,
       "tour": "ATP"
     },
     {
       "tournament": "Monastir 3 challenger",
-      "time": "12:30",
+      "time": "12:40",
       "player1": "Balshaw F. (1)",
       "player2": "Lagutin P. (6)",
-      "odds1": 1.49,
-      "odds2": 2.51,
+      "odds1": 1.48,
+      "odds2": 2.53,
       "tour": "ATP"
     },
     {
       "tournament": "Copenhagen challenger",
-      "time": "12:30",
-      "player1": "Rincon D. (3)",
-      "player2": "Monday J.",
-      "odds1": 1.8,
-      "odds2": 1.94,
+      "time": "12:40",
+      "player1": "Monday J.",
+      "player2": "Rincon D. (3)",
+      "odds1": 2.11,
+      "odds2": 1.68,
       "tour": "ATP"
     },
     {
       "tournament": "Trnava 2 challenger",
-      "time": "12:30",
-      "player1": "Wiskandt M. (5)",
-      "player2": "Maxted L. (6)",
-      "odds1": 3.06,
-      "odds2": 1.35,
+      "time": "13:15",
+      "player1": "Maxted L. (6)",
+      "player2": "Wiskandt M. (5)",
+      "odds1": 1.31,
+      "odds2": 3.3,
       "tour": "ATP"
     },
     {
       "tournament": "Ultimate Tennis Showdown",
       "time": "14:00",
-      "player1": "Griekspoor T.",
-      "player2": "Humbert U.",
-      "odds1": 2.12,
-      "odds2": 1.67,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Copenhagen challenger",
-      "time": "14:30",
-      "player1": "Cazaux A.",
-      "player2": "Gadamauri B. (4)",
-      "odds1": 1.13,
-      "odds2": 5.36,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Rio de Janeiro challenger",
-      "time": "15:00",
-      "player1": "Villanueva G. (4)",
-      "player2": "Gomez F. (5)",
-      "odds1": 2.14,
-      "odds2": 1.65,
+      "player1": "Humbert U.",
+      "player2": "Griekspoor T.",
+      "odds1": 1.66,
+      "odds2": 2.14,
       "tour": "ATP"
     },
     {
@@ -97,8 +79,26 @@
       "time": "15:00",
       "player1": "Nakashima B.",
       "player2": "Rublev A.",
-      "odds1": 1.99,
+      "odds1": 1.98,
       "odds2": 1.77,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Rio de Janeiro challenger",
+      "time": "15:10",
+      "player1": "Villanueva G. (4)",
+      "player2": "Gomez F. (5)",
+      "odds1": 2.12,
+      "odds2": 1.66,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Copenhagen challenger",
+      "time": "15:40",
+      "player1": "Cazaux A.",
+      "player2": "Gadamauri B. (4)",
+      "odds1": 1.12,
+      "odds2": 5.65,
       "tour": "ATP"
     },
     {
@@ -112,11 +112,11 @@
     },
     {
       "tournament": "Rio de Janeiro challenger",
-      "time": "16:30",
+      "time": "16:40",
       "player1": "Roca Batalla O. (1)",
       "player2": "Storck Franca L.",
       "odds1": 1.24,
-      "odds2": 3.79,
+      "odds2": 3.8,
       "tour": "ATP"
     },
     {
@@ -124,6 +124,15 @@
       "time": "17:00",
       "player1": "Alves M. (7)",
       "player2": "Alvarez Valdes L. (3)",
+      "odds1": 2.99,
+      "odds2": 1.35,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Ultimate Tennis Showdown",
+      "time": "17:00",
+      "player1": "Rune H.",
+      "player2": "Blockx A.",
       "odds1": null,
       "odds2": null,
       "tour": "ATP"
@@ -138,21 +147,30 @@
       "tour": "ATP"
     },
     {
-      "tournament": "La Paz challenger",
-      "time": "18:30",
-      "player1": "Andrade Da Silva L.",
-      "player2": "Ambrogi L. (2)",
-      "odds1": 1.56,
-      "odds2": 2.26,
+      "tournament": "Next Gen ATP Finals",
+      "time": "19:10",
+      "player1": "Landaluce M.",
+      "player2": "Sakamoto R.",
+      "odds1": 1.39,
+      "odds2": 2.96,
       "tour": "ATP"
     },
     {
       "tournament": "Next Gen ATP Finals",
-      "time": "19:00",
-      "player1": "Landaluce M.",
-      "player2": "Sakamoto R.",
+      "time": "21:10",
+      "player1": "Blanch D.",
+      "player2": "Kumstat J.",
+      "odds1": 3.53,
+      "odds2": 1.29,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "La Paz challenger",
+      "time": "21:15",
+      "player1": "Andrade Da Silva L.",
+      "player2": "Ambrogi L. (2)",
       "odds1": 1.58,
-      "odds2": 2.3,
+      "odds2": 2.28,
       "tour": "ATP"
     }
   ]
