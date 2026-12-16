@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-15T00:47:42.027858",
-  "count": 53,
+  "last_updated": "2026-12-16T01:58:19.115443",
+  "count": 38,
   "matches": [
     {
       "tournament": "World TeamTennis",
@@ -22,7 +22,25 @@
     },
     {
       "tournament": "World TeamTennis",
-      "time": "01:40",
+      "time": "01:10",
+      "player1": "Jovic I.",
+      "player2": "Osorio C.",
+      "odds1": 1.42,
+      "odds2": 2.69,
+      "tour": "WTA"
+    },
+    {
+      "tournament": "World TeamTennis",
+      "time": "01:55",
+      "player1": "Tiafoe F.",
+      "player2": "Paul T.",
+      "odds1": 1.94,
+      "odds2": 1.8,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "World TeamTennis",
+      "time": "02:00",
       "player1": "Bouzkova M.",
       "player2": "Gauff C.",
       "odds1": 2.75,
@@ -31,7 +49,16 @@
     },
     {
       "tournament": "World TeamTennis",
-      "time": "03:00",
+      "time": "03:30",
+      "player1": "Pegula J.",
+      "player2": "Gauff C.",
+      "odds1": 2.03,
+      "odds2": 1.73,
+      "tour": "WTA"
+    },
+    {
+      "tournament": "World TeamTennis",
+      "time": "04:00",
       "player1": "Shapovalov D.",
       "player2": "Paul T.",
       "odds1": 2.2,
@@ -40,7 +67,43 @@
     },
     {
       "tournament": "World TeamTennis",
-      "time": "03:40",
+      "time": "04:00",
+      "player1": "Zheng M.",
+      "player2": "Lee J.",
+      "odds1": 1.63,
+      "odds2": 2.19,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Nonthaburi 4 challenger",
+      "time": "04:30",
+      "player1": "Hong S.",
+      "player2": "Sharipov M. (3)",
+      "odds1": 2.21,
+      "odds2": 1.6,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Nonthaburi 4 challenger",
+      "time": "04:30",
+      "player1": "Boogaard T.",
+      "player2": "Castelnuovo L.",
+      "odds1": 1.63,
+      "odds2": 2.16,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Nonthaburi 4 challenger",
+      "time": "04:30",
+      "player1": "Trotter J.",
+      "player2": "Demin Y.",
+      "odds1": 2.24,
+      "odds2": 1.59,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "World TeamTennis",
+      "time": "05:00",
       "player1": "McDonald M.",
       "player2": "Lee J.",
       "odds1": 1.6,
@@ -49,434 +112,236 @@
     },
     {
       "tournament": "Nonthaburi 4 challenger",
-      "time": "04:00",
-      "player1": "M Rifki F.",
-      "player2": "Van Herzeele J.",
-      "odds1": 1.15,
-      "odds2": 4.93,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Nonthaburi 4 challenger",
-      "time": "04:00",
-      "player1": "Hong S.",
-      "player2": "Johnson S.",
-      "odds1": 1.62,
-      "odds2": 2.16,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Nonthaburi 4 challenger",
-      "time": "04:00",
-      "player1": "Demin Y.",
-      "player2": "Honda N.",
+      "time": "06:00",
+      "player1": "Strombachs R.",
+      "player2": "M Rifki F.",
       "odds1": 1.37,
-      "odds2": 2.93,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Nonthaburi 4 challenger",
-      "time": "05:30",
-      "player1": "Moriya H.",
-      "player2": "Jones M.",
-      "odds1": 2.14,
-      "odds2": 1.65,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Nonthaburi 4 challenger",
-      "time": "05:30",
-      "player1": "Dev S.",
-      "player2": "Delaney J. (8)",
-      "odds1": 3.51,
-      "odds2": 1.27,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Nonthaburi 4 challenger",
-      "time": "05:30",
-      "player1": "Delage P.",
-      "player2": "Castelnuovo L.",
-      "odds1": 2.79,
-      "odds2": 1.39,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Nonthaburi 4 challenger",
-      "time": "07:00",
-      "player1": "Leong M.",
-      "player2": "Sornlaksup P.",
-      "odds1": 1.5,
-      "odds2": 2.46,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Nonthaburi 4 challenger",
-      "time": "07:00",
-      "player1": "Purcell M.",
-      "player2": "Prihodko O.",
-      "odds1": 1.13,
-      "odds2": 5.44,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Nonthaburi 4 challenger",
-      "time": "07:00",
-      "player1": "Matsuoka H. (4)",
-      "player2": "Delaney J.",
-      "odds1": 1.05,
-      "odds2": 8.73,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Nonthaburi 4 challenger",
-      "time": "08:30",
-      "player1": "Milic O.",
-      "player2": "Bouzige M.",
-      "odds1": 1.25,
-      "odds2": 3.72,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Nonthaburi 4 challenger",
-      "time": "08:30",
-      "player1": "Cui J.",
-      "player2": "Samrej K. (6)",
-      "odds1": 1.59,
-      "odds2": 2.24,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Nonthaburi 4 challenger",
-      "time": "10:00",
-      "player1": "Harris B. (1)",
-      "player2": "Simundza J.",
-      "odds1": 1.3,
-      "odds2": 3.26,
+      "odds2": 2.9,
       "tour": "ATP"
     },
     {
       "tournament": "Guanzate challenger",
       "time": "10:00",
-      "player1": "Marrero Curbelo I.",
-      "player2": "Gadamauri B. (5)",
-      "odds1": 5.42,
-      "odds2": 1.13,
+      "player1": "Martin Manzano J.",
+      "player2": "Colombo A.",
+      "odds1": 1.6,
+      "odds2": 2.22,
       "tour": "ATP"
     },
     {
       "tournament": "Guanzate challenger",
       "time": "10:00",
-      "player1": "Kravchenko G. (7)",
-      "player2": "Massard L.",
-      "odds1": 1.45,
-      "odds2": 2.61,
+      "player1": "Rossi L.",
+      "player2": "Ghibaudo A.",
+      "odds1": 3.12,
+      "odds2": 1.33,
       "tour": "ATP"
     },
     {
       "tournament": "Limoges",
       "time": "10:00",
-      "player1": "Ristic M.",
-      "player2": "Iatcenko P.",
-      "odds1": 2.3,
-      "odds2": 1.58,
-      "tour": "WTA"
-    },
-    {
-      "tournament": "Guanzate challenger",
-      "time": "11:30",
-      "player1": "Makk P.",
-      "player2": "Perego G.",
-      "odds1": 1.66,
-      "odds2": 2.1,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Guanzate challenger",
-      "time": "11:30",
-      "player1": "Milev Y.",
-      "player2": "Debru G.",
-      "odds1": 3.7,
-      "odds2": 1.23,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Limoges",
-      "time": "11:30",
-      "player1": "De Stefano S.",
-      "player2": "Gorgodze E.",
-      "odds1": 1.25,
-      "odds2": 3.71,
-      "tour": "WTA"
-    },
-    {
-      "tournament": "Guanzate challenger",
-      "time": "13:00",
-      "player1": "Almazan Valiente I.",
-      "player2": "Sanchez Quilez A. (6)",
-      "odds1": 2.92,
-      "odds2": 1.37,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Guanzate challenger",
-      "time": "13:00",
-      "player1": "Krutykh O.",
-      "player2": "Rincon D. (3)",
-      "odds1": 3.36,
-      "odds2": 1.29,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Limoges",
-      "time": "13:00",
-      "player1": "Tubello A.",
-      "player2": "Teichmann J.",
-      "odds1": 2.52,
-      "odds2": 1.49,
-      "tour": "WTA"
-    },
-    {
-      "tournament": "Blumenau challenger",
-      "time": "14:00",
-      "player1": "Aguilar Cardozo J. (4)",
-      "player2": "Rodriguez L.",
-      "odds1": 1.26,
-      "odds2": 3.6,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Blumenau challenger",
-      "time": "14:00",
-      "player1": "Lino C.",
-      "player2": "Guillen Meza A.",
-      "odds1": 11.9,
-      "odds2": 1.03,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Blumenau challenger",
-      "time": "14:00",
-      "player1": "Orlov V.",
-      "player2": "Tenti F.",
-      "odds1": 1.16,
-      "odds2": 4.88,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Guanzate challenger",
-      "time": "14:30",
-      "player1": "Bonding O.",
-      "player2": "Wehnelt K.",
-      "odds1": 1.69,
-      "odds2": 2.04,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Guanzate challenger",
-      "time": "14:30",
-      "player1": "Grenier H.",
-      "player2": "Iannaccone F.",
-      "odds1": 1.48,
-      "odds2": 2.5,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Blumenau challenger",
-      "time": "15:30",
-      "player1": "Dutra da Silva D.",
-      "player2": "Rodriguez Taverna S.",
+      "player1": "Smith T.",
+      "player2": "Valdmannova V.",
       "odds1": 3.38,
-      "odds2": 1.3,
+      "odds2": 1.29,
+      "tour": "WTA"
+    },
+    {
+      "tournament": "Guanzate challenger",
+      "time": "11:30",
+      "player1": "Travaglia S. (1)",
+      "player2": "Miyoshi K.",
+      "odds1": 1.79,
+      "odds2": 1.94,
       "tour": "ATP"
     },
     {
-      "tournament": "Blumenau challenger",
-      "time": "15:30",
-      "player1": "Aguilar Cardozo F.",
-      "player2": "Estevez J. (7)",
-      "odds1": 3.05,
-      "odds2": 1.35,
+      "tournament": "Guanzate challenger",
+      "time": "11:30",
+      "player1": "Debru G.",
+      "player2": "Bobichon M.",
+      "odds1": 1.35,
+      "odds2": 3.03,
       "tour": "ATP"
     },
     {
-      "tournament": "Blumenau challenger",
-      "time": "15:30",
-      "player1": "Remondy Pagotto V.",
-      "player2": "Kicker N. (3)",
-      "odds1": 6.85,
-      "odds2": 1.09,
+      "tournament": "Limoges",
+      "time": "11:30",
+      "player1": "Zhang S. (4)",
+      "player2": "Avdeeva J.",
+      "odds1": 1.19,
+      "odds2": 4.46,
+      "tour": "WTA"
+    },
+    {
+      "tournament": "Guanzate challenger",
+      "time": "13:00",
+      "player1": "Willwerth B.",
+      "player2": "Gadamauri B. (5)",
+      "odds1": 3.44,
+      "odds2": 1.28,
       "tour": "ATP"
     },
     {
-      "tournament": "La Paz 2 challenger",
-      "time": "16:00",
-      "player1": "Munoz Navia D.",
-      "player2": "Alves M. (7)",
-      "odds1": 9.81,
-      "odds2": 1.03,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "La Paz 2 challenger",
-      "time": "16:00",
-      "player1": "Agamenone F. (3)",
-      "player2": "Hernandez Serrano J.",
+      "tournament": "Guanzate challenger",
+      "time": "13:00",
+      "player1": "Gulin S. (4)",
+      "player2": "Makk P.",
       "odds1": 1.36,
       "odds2": 2.95,
       "tour": "ATP"
     },
     {
-      "tournament": "La Paz 2 challenger",
-      "time": "16:00",
-      "player1": "Hollender N.",
-      "player2": "Claverie L.",
-      "odds1": 7.7,
-      "odds2": 1.05,
-      "tour": "ATP"
+      "tournament": "Limoges",
+      "time": "13:00",
+      "player1": "Sorribes Tormo S.",
+      "player2": "Jacquemot E. (7)",
+      "odds1": 2.53,
+      "odds2": 1.49,
+      "tour": "WTA"
     },
     {
       "tournament": "Guanzate challenger",
-      "time": "16:00",
-      "player1": "Deckers A.",
-      "player2": "Bertola R. (2)",
-      "odds1": 2.06,
-      "odds2": 1.7,
+      "time": "14:30",
+      "player1": "Massard L.",
+      "player2": "Tabacco G.",
+      "odds1": 2.4,
+      "odds2": 1.53,
       "tour": "ATP"
     },
     {
       "tournament": "Limoges",
-      "time": "16:00",
-      "player1": "Alexandrova E. (1)",
-      "player2": "Falkowska W.",
-      "odds1": 1.1,
-      "odds2": 6.43,
+      "time": "14:30",
+      "player1": "Monnot A.",
+      "player2": "Ponchet J.",
+      "odds1": 4.27,
+      "odds2": 1.2,
       "tour": "WTA"
     },
     {
       "tournament": "Blumenau challenger",
-      "time": "17:30",
-      "player1": "Roca Batalla O. (1)",
-      "player2": "Oliveira N.",
-      "odds1": 1.16,
-      "odds2": 4.64,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Blumenau challenger",
-      "time": "17:30",
-      "player1": "Boscardin Dias P. (6)",
-      "player2": "Tosetto R.",
-      "odds1": 1.17,
-      "odds2": 4.65,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "La Paz 2 challenger",
-      "time": "17:30",
-      "player1": "Dellien M.",
-      "player2": "Ambrogi L. (2)",
-      "odds1": 2.44,
-      "odds2": 1.51,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Limoges",
-      "time": "17:30",
-      "player1": "Friedsam A.",
-      "player2": "Korpatsch T. (3)",
-      "odds1": 1.89,
-      "odds2": 1.84,
-      "tour": "WTA"
-    },
-    {
-      "tournament": "La Paz 2 challenger",
-      "time": "18:00",
-      "player1": "Chopra K.",
-      "player2": "Alvarez Valdes L. (4)",
-      "odds1": 7.91,
-      "odds2": 1.06,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "Blumenau challenger",
-      "time": "19:00",
+      "time": "15:00",
       "player1": "Villanueva G. (5)",
       "player2": "Zanellato N.",
-      "odds1": 1.17,
-      "odds2": 4.77,
+      "odds1": 1.16,
+      "odds2": 4.83,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Blumenau challenger",
+      "time": "15:00",
+      "player1": "Ortenblad Nogueira H.",
+      "player2": "Fontes Damorim F.",
+      "odds1": 4.11,
+      "odds2": 1.21,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Blumenau challenger",
+      "time": "15:00",
+      "player1": "Cigarran T.",
+      "player2": "Wong T.",
+      "odds1": 1.05,
+      "odds2": 8.76,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Blumenau challenger",
+      "time": "16:30",
+      "player1": "Goncalves dos Santos M.",
+      "player2": "Chabalgoity P.",
+      "odds1": 6.51,
+      "odds2": 1.09,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Blumenau challenger",
+      "time": "16:30",
+      "player1": "Goncalves Ceolin J.",
+      "player2": "De La Fuente S.",
+      "odds1": 2.67,
+      "odds2": 1.42,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "Blumenau challenger",
+      "time": "17:00",
+      "player1": "Martinez T.",
+      "player2": "Ribero F.",
+      "odds1": 1.69,
+      "odds2": 2.09,
       "tour": "ATP"
     },
     {
       "tournament": "La Paz 2 challenger",
-      "time": "19:00",
-      "player1": "Zeballos F.",
-      "player2": "Andrade Da Silva L.",
-      "odds1": null,
-      "odds2": null,
+      "time": "17:00",
+      "player1": "Chepelev A. (5)",
+      "player2": "Fernandez B.",
+      "odds1": 1.41,
+      "odds2": 2.65,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "La Paz 2 challenger",
+      "time": "17:00",
+      "player1": "Ficovich J. (6)",
+      "player2": "Claverie L.",
+      "odds1": 1.52,
+      "odds2": 2.38,
+      "tour": "ATP"
+    },
+    {
+      "tournament": "La Paz 2 challenger",
+      "time": "17:00",
+      "player1": "Andrade Da Silva L.",
+      "player2": "Ambrogi L. (2)",
+      "odds1": 1.64,
+      "odds2": 2.14,
       "tour": "ATP"
     },
     {
       "tournament": "Limoges",
-      "time": "19:00",
-      "player1": "Minnen G.",
-      "player2": "Feistel G.",
-      "odds1": 1.08,
-      "odds2": 7.34,
+      "time": "17:30",
+      "player1": "Pigato L. (6)",
+      "player2": "Boulard L.",
+      "odds1": 1.07,
+      "odds2": 7.51,
       "tour": "WTA"
     },
     {
-      "tournament": "La Paz 2 challenger",
-      "time": "19:30",
-      "player1": "Aboian V. (1)",
-      "player2": "Dickerson R.",
-      "odds1": 1.12,
-      "odds2": 5.71,
+      "tournament": "Blumenau challenger",
+      "time": "18:00",
+      "player1": "Roca Batalla O. (1)",
+      "player2": "Oliveira N.",
+      "odds1": 1.13,
+      "odds2": 5.24,
       "tour": "ATP"
     },
     {
       "tournament": "La Paz 2 challenger",
-      "time": "19:30",
-      "player1": "Turcanu R.",
-      "player2": "Magadan A. (8)",
-      "odds1": 1.84,
-      "odds2": 1.86,
+      "time": "18:30",
+      "player1": "Brown P.",
+      "player2": "Alvarez Valdes L. (4)",
+      "odds1": 12.76,
+      "odds2": 1.01,
       "tour": "ATP"
     },
     {
-      "tournament": "La Paz 2 challenger",
-      "time": "20:00",
-      "player1": "Osorio J.",
-      "player2": "Arias B.",
-      "odds1": 1.11,
-      "odds2": 5.76,
-      "tour": "ATP"
+      "tournament": "Limoges",
+      "time": "22:00",
+      "player1": "Minnen G.",
+      "player2": "Timofeeva M. (2)",
+      "odds1": 1.65,
+      "odds2": 2.15,
+      "tour": "WTA"
     },
     {
-      "tournament": "La Paz 2 challenger",
-      "time": "21:00",
-      "player1": "Covato M.",
-      "player2": "Hernandez Ramirez S.",
-      "odds1": 2.08,
-      "odds2": 1.55,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "La Paz 2 challenger",
-      "time": "21:00",
-      "player1": "Perez B.",
-      "player2": "Mouilleron Salvo M.",
-      "odds1": 1.52,
-      "odds2": 2.01,
-      "tour": "ATP"
-    },
-    {
-      "tournament": "La Paz 2 challenger",
-      "time": "21:30",
-      "player1": "Lora S.",
-      "player2": "Ganesan A.",
-      "odds1": 5.14,
-      "odds2": 1.12,
+      "tournament": "Blumenau challenger",
+      "time": "22:30",
+      "player1": "Malacarne B.",
+      "player2": "Ribeiro E. (8)",
+      "odds1": 16.97,
+      "odds2": 1.01,
       "tour": "ATP"
     }
   ]
